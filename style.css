@@ -1,0 +1,15 @@
+h1 {
+    text-align: center;
+    font-size: 150px;
+}
+
+button {
+    color: white;
+    background-color: grey;
+}
+.container {
+   align-items: center;
+}
+body {
+    text-align: center;
+}
